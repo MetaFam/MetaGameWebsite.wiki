@@ -1,1 +1,1 @@
- 
+ Moved to the [actual wiki](https://wiki.metagame.wtf/).
